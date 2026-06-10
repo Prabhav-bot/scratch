@@ -48,17 +48,17 @@ function App() {
       
       {/* Scroll Progress Bar */}
       <div 
-        className="fixed top-0 left-0 h-1 bg-gradient-to-r from-[#00f2fe] via-[#4facfe] to-[#10b981] z-50 transition-all duration-75"
+        className="fixed top-0 left-0 h-1 bg-gradient-to-r from-[#00f2fe] via-[#4facfe] to-[#10b981] z-[60] transition-all duration-75"
         style={{ width: `${scrollProgress}%` }}
       />
 
       {/* Responsive Header Navbar */}
-      <header className={`fixed top-0 left-0 w-full z-45 transition-all duration-300 border-b ${
+      <header className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 border-b ${
         darkMode 
           ? 'bg-[#0a0b10]/80 border-slate-800/60 backdrop-blur-md' 
           : 'bg-white/80 border-slate-200 backdrop-blur-md'
       }`}>
-        <div className="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
+        <div className="max-w-5xl mx-auto px-4 py-3.5 flex items-center justify-between">
           
           {/* Logo Brand */}
           <a href="#home" className="flex items-center gap-2 group">
@@ -73,13 +73,15 @@ function App() {
           </a>
 
           {/* Desktop Navigation Link Items */}
-          <nav className="hidden md:flex items-center gap-6">
+          <nav className="hidden md:flex items-center gap-2">
             {navLinks.map((link) => (
               <a 
                 key={link.label}
                 href={link.href}
-                className={`text-sm font-semibold transition-colors duration-300 hover:text-[#00f2fe] ${
-                  darkMode ? 'text-slate-400' : 'text-slate-650'
+                className={`text-sm font-semibold px-3 py-2 rounded-xl transition-all duration-200 hover:text-[#00f2fe] ${
+                  darkMode 
+                    ? 'text-slate-400 hover:bg-slate-900/60' 
+                    : 'text-slate-600 hover:bg-slate-100'
                 }`}
               >
                 {link.label}
@@ -124,8 +126,10 @@ function App() {
                 key={link.label}
                 href={link.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className={`text-sm font-bold tracking-wide transition-colors duration-300 hover:text-[#00f2fe] ${
-                  darkMode ? 'text-slate-300' : 'text-slate-700'
+                className={`text-sm font-bold tracking-wide py-2 px-3.5 rounded-xl transition-all duration-200 hover:text-[#00f2fe] ${
+                  darkMode 
+                    ? 'text-slate-300 hover:bg-slate-900/60' 
+                    : 'text-slate-700 hover:bg-slate-100'
                 }`}
               >
                 {link.label}
