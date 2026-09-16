@@ -70,3 +70,24 @@
   -ms-overflow-style: none;  /* IE and Edge */
   scrollbar-width: none;  /* Firefox */
 }
+
+/* Print Rules for Clean Resume Export */
+@media print {
+  header, footer, button, nav, .DevTerminal, [title="Back to Top"] {
+    display: none !important;
+  }
+
+  body {
+    background: white !important;
+    color: black !important;
+  }
+
+  .ResumeModal {
+    position: static !important;
+    max-height: none !important;
+    background: white !important;
+    color: black !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+}

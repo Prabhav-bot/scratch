@@ -18,6 +18,7 @@ export default {
       },
       fontFamily: {
         sans: ['Outfit', 'Inter', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'monospace'],
       },
       animation: {
         'glow-pulse': 'glow-pulse 2s infinite alternate',
